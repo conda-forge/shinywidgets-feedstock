@@ -1,5 +1,5 @@
 {% set name = "shinywidgets" %}
-{% set version = "0.8.2" %}
+{% set version = "1.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/shinywidgets-{{ version }}.tar.gz
-  sha256: 404307860a398c07854fc3cef018d0c628d036902d78e5f56643492e987e8f5d
+  sha256: 4192954342a795cfa20eb7b290e40be97daf943b4f2eba0dcfc50c5a6664c7f8
 
 build:
   noarch: python
