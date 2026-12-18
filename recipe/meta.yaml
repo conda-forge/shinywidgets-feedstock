@@ -1,5 +1,5 @@
 {% set name = "shinywidgets" %}
-{% set version = "1.0.0" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/shinywidgets-{{ version }}.tar.gz
-  sha256: 4192954342a795cfa20eb7b290e40be97daf943b4f2eba0dcfc50c5a6664c7f8
+  sha256: a2ad28626e0f9f42e2d0e6b15d40eb42b7de0f9f51831e1c40f4c861f9201248
 
 build:
   noarch: python
@@ -23,10 +23,11 @@ requirements:
   run:
     - python >={{ python_min }}
     - anywidget
-    - ipywidgets >=7.6.5
+    - ipywidgets >=8.1
     - jupyter_core
-    - shiny >=0.6.1.9005
+    - shiny >=1.9.0
     - python-dateutil >=2.8.2
+    - meteorjson >=3.13.0
 
 test:
   imports:
